@@ -1,7 +1,8 @@
-# BorutoDaiChien
+# NarutoDaiChien_Resurrected
 Naruto Đại Chiến hồi sinh với diện mạo mới
-# Boruto Đại Chiến — Cập nhật ngày 05/12/2026
+# Naruto Đại Chiến Resurrected
 
+# Bản cập nhật 1.0.2
 ---
 
 ## ✨ Tính năng mới
