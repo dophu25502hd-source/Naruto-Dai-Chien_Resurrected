@@ -3,7 +3,6 @@ Naruto Đại Chiến hồi sinh với diện mạo mới
 # Naruto Đại Chiến Resurrected
 
 # Bản cập nhật 1.0.2
----
 
 ## ✨ Tính năng mới
 
