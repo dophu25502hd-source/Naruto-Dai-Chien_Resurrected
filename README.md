@@ -28,6 +28,7 @@ Naruto Đại Chiến hồi sinh với diện mạo mới
 
 - Đồng hành không có thẻ chiêu mộ riêng thì không cần thẻ.
 - **Vật phẩm mới: Đá đột phá** — mua ở **Cửa hàng Nguyên bảo** (tab Nguyên liệu) giá **20 Nguyên bảo**/viên, bán lại được 10 bạc.
+- Farm ở sự kiện vĩ thú với tỉ lệ 15% rơi ở quái mọi cấp độ. Boss1 và boss2 của sự kiện chắc chắn sẽ rơi 1 viên.
 
 ### 🌟 Thiên phú đồng hành tự chọn (MỚI)
 - Đột phá lên **S, SS hoặc SSS** sẽ mở **2 ô thiên phú tự chọn**. Hạng A không có ô tự chọn.
