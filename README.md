@@ -1,7 +1,114 @@
 # NarutoDaiChien_Resurrected
 Naruto Đại Chiến hồi sinh với diện mạo mới
-# Naruto Đại Chiến Resurrected
 
+# Naruto Đại Chiến Resurrected — Cập nhật ngày 07/12/2026
+
+> **Phiên bản 1.0.3** — gồm mọi thay đổi đã lên server từ bản cập nhật 05/12/2026 (gộp cả nội dung cập nhật 06/12/2026).
+> - **Game đổi tên thành Naruto Đại Chiến Resurrected.** Nên tải **Launcher PC / APK 1.0.3** mới để thấy tên mới. Bản 1.0.2 vẫn vào game được; bản 1.0.1 trở về trước phải cập nhật.
+> - Các thay đổi còn lại là phía server, vào game như bình thường. Trên PC hãy **thoát hẳn launcher rồi mở lại** để nhận giao diện Đột phá mới.
+
+---
+
+## ✨ Tính năng mới
+
+### 💥 Đột phá cấp bậc đồng hành (MỚI)
+- Mọi đồng hành đều có thể **đột phá lên hạng cao hơn**: **B → A → S → SS → SSS**.
+- Điều kiện: nâng đồng hành tới **bậc tối đa của hạng hiện tại**: **B+10, A+15, S+20, SS+25, SSS+30**. Khi đạt, điều kiện đột phá hiện ngay ở chỗ nâng cấp trong bảng chiêu mộ.
+- Đột phá xong, đồng hành về **+0 của hạng mới** với chỉ số chuẩn của hạng đó, rồi nâng tiếp +1, +2… như bình thường. Ngoại hình và chiêu thức giữ nguyên.
+- **Đột phá lại ở SSS:** đồng hành SSS+30 có thể đột phá lại, về **SSS+25**, để chọn lại thiên phú.
+- Chi phí mỗi lần đột phá:
+
+| Đột phá | Cuộn nâng cấp | Đá đột phá | Thẻ chiêu mộ của tướng | Điểm chiêu mộ | Danh vọng | Bạc |
+|---|---|---|---|---|---|---|
+| B → A | 50 Cuộn (B) | 10 | 5 | 300 | 50.000 | 2.000.000 |
+| A → S | 50 Cuộn (S) | 20 | 10 | 1.000 | 200.000 | 5.000.000 |
+| S → SS | 50 Cuộn (SS) | 30 | 20 | 3.000 | 3.000.000 | 10.000.000 |
+| SS → SSS | 50 Cuộn (SSS) | 40 | 30 | 8.000 | 6.000.000 | 20.000.000 |
+| SSS đột phá lại | 50 Cuộn (SSS) | 50 | 30 | 8.000 | 6.000.000 | 20.000.000 |
+
+- Đồng hành không có thẻ chiêu mộ riêng thì không cần thẻ.
+- **Vật phẩm mới: Đá đột phá** — mua ở **Cửa hàng Nguyên bảo** (tab Nguyên liệu) giá **20 Nguyên bảo**/viên, bán lại được 10 bạc.
+
+### 🌟 Thiên phú đồng hành tự chọn (MỚI)
+- Đột phá lên **S, SS hoặc SSS** sẽ mở **2 ô thiên phú tự chọn**. Hạng A không có ô tự chọn.
+- Ô đang chờ chọn **sáng nhấp nháy** trong bảng chiêu mộ (cột Kỹ năng). Nhấp vào ô để mở **bảng Thiên phú**: lưới biểu tượng, có nút sang trang, rê chuột xem mô tả.
+- Danh sách chọn gồm thiên phú đặc biệt của các tướng gốc thuộc hạng liên quan (S: 5, SS: 47, SSS: 68 thiên phú). Không chọn trùng thiên phú giữa 2 ô.
+- Đã chọn thì ô **khoá tới lần đột phá kế tiếp**. Muốn chọn lại ở SSS thì dùng **đột phá lại**.
+- Thiên phú đã chọn có hiệu lực ngay trong trận và hiện trong bảng chi tiết đồng hành.
+- Lưu ý: một số thiên phú cần cấm thuật đi kèm (Izanagi / Hồi sinh) mới phát huy tác dụng.
+
+### 🪨 Đồng hành mới: Muu (SS)
+- Thêm đồng hành **Muu (SS)** với hoạt ảnh riêng (bay lướt trên bản đồ) và 4 chiêu theo hệ của Onoki.
+- Chiêu mộ ở Lv85, cần Deidara SS+10 và Konan SS+10. Có thể nâng tới **SS+30**.
+- **Thẻ chiêu mộ Muu** và **Thẻ biến hình Muu** có biểu tượng riêng. Trang biến thân Muu mở ở Lv95.
+
+### 👑 Nâng bậc SSS+1..SSS+30 cho Hashirama Tiên Nhân & Minato Kurama Mode
+- Hai đồng hành SSS này giờ nâng được tới **SSS+30**, chỉ số mỗi bậc ngang Madara Lục Đạo cùng bậc. Chiêu, thiên phú và ngoại hình giữ nguyên.
+
+### 🦊 Sự kiện Vĩ Thú 2 giai đoạn (Nhất Vĩ & Cửu Vĩ)
+- Ở bản đồ **Nhất Vĩ** và **Cửu Vĩ**, khi có người kết liễu **Jinchuriki** (Gaara / Naruto), **5 giây sau Vĩ Thú (Shukaku / Kurama) xuất hiện** ở một vị trí **ngẫu nhiên** trên bản đồ.
+- Từ lúc Jinchuriki ngã xuống tới khi Vĩ Thú bị hạ (hoặc hết giờ sự kiện), **ô tự động tìm đường bị ẩn**: hãy tự đi tìm Vĩ Thú!
+- Vĩ Thú mạnh hơn Jinchuriki: máu ×1.5, công và thủ ×1.2, có thêm thiên phú Cường hóa và Cuồng nộ.
+- Bảng xếp hạng sát thương cộng cả hai boss. Người **kết liễu Vĩ Thú** nhận thêm phần thưởng riêng.
+- Nếu Jinchuriki ngã gần hết giờ, sự kiện kéo dài thêm để Vĩ Thú tồn tại ít nhất 5 phút.
+- Các bản đồ Vĩ Thú khác vẫn có 1 boss như trước.
+
+### 🦊 Cửu Vĩ Kurama
+- Thêm **Cửu Vĩ Kurama**: biến thân (thẻ biến thân riêng) và boss ở bản đồ Cửu Vĩ, kèm bộ hình **Naruto Lục Đạo**.
+- 4 chiêu của Kurama được làm mới:
+  - **Móng Vuốt Chakra:** 210% Sát thương Kỹ năng, chuỗi 10 đòn (mỗi đòn 12%), gây **Chảy máu** mất 5% HP mỗi lượt (tối đa 150k) trong 5 lượt.
+  - **Gầm Chakra:** 300% Sát thương Kỹ năng, chuỗi 8 đòn (mỗi đòn 14%), 50% khả năng **Choáng** 1 hiệp.
+  - **Áo Chakra Cửu Vĩ:** hồi 10% HP tối đa, tăng Phòng thủ 30% trong 3 hiệp.
+  - **Vĩ Thú Ngọc:** 310% Sát thương Kỹ năng, giảm 10000 Bạo kích của kẻ địch trong 2 hiệp.
+  - Mỗi chiêu có thêm hiệu ứng QTE: sát thương +10% / bỏ qua né tránh / hồi 20 Chakra / đối thủ mất 20 Chakra.
+
+### 🌀 Nhẫn giới đại chiến
+- **Nhẫn giới đại chiến đã mở**: 9 làng (Cỏ, Mưa, Âm Thanh, Thác Nước, Cát, Sương Mù, Mây, Đá, Lá) với các căn cứ để chiếm giữ.
+- Đánh quái canh hoặc chủ căn cứ để chiếm. Giữ căn cứ nhận **Bí kỹ + Cuộn mỗi giờ** (căn cứ boss thưởng nhiều hơn).
+- Có Lệnh tấn công (tối đa 20, hồi lúc 11h, 16h, 20h), mạng tấn công, thời gian bảo vệ 15 phút và giữ tối đa 4 giờ.
+- Căn cứ đã hạ quái nhưng đang trống phải **đánh lại quái canh** mới chiếm được.
+- Chiếm được căn cứ thì **tự xếp 3 đồng hành mạnh nhất** vào đội phòng thủ.
+
+### 🏆 Đấu trường
+- **Danh hiệu Đấu trường** theo điểm (14 mốc), cộng chỉ số khi vào trận. Bảng Đấu trường hiện danh hiệu hiện tại và mốc kế tiếp.
+- Điểm được/mất theo chênh lệch điểm với đối thủ. Sau trận hồi máu theo danh hiệu.
+- **Bảng Top 10** mở được, có nút **Khiêu chiến** người trong Top 10.
+- **Quà hạng hằng ngày** theo bảng gốc (Danh vọng + EXP), hạng 11–100 có thêm Rương Sắt.
+
+### 📜 Cốt truyện
+- Mở đủ **229/229 ải chính tuyến**, mở khóa lần lượt theo tiến độ.
+
+### 🖥️ Launcher PC & APK
+- **1.0.3:** đổi tên game thành **Naruto Đại Chiến Resurrected** (tên ứng dụng, cửa sổ, trang Web). Cài đè được lên bản cũ, không mất dữ liệu.
+- **1.0.2:** thêm nút **thu/phóng màn game** `[−] 100% [+]` trên thanh trên cùng (50%–200%). Bấm ô % để về 100%. Trên PC dùng được phím tắt **Ctrl +/−/0**.
+
+---
+
+## ⚖️ Thay đổi
+
+- **Chuỗi nâng bậc hạng SS** của các đồng hành nay tối đa **SS+25**, sau đó đột phá lên SSS (riêng Muu vẫn tới SS+30).
+- **Trận boss không còn nút bỏ qua (Skip):** áp dụng cho Boss thế giới (Jinchuriki, Vĩ Thú) và Akatsuki.
+- **Boss thế giới miễn Chảy máu / Độc / Bỏng**, giống như miễn "hạ gục ngay". Người chơi vẫn có thể bị boss gây chảy máu.
+- **Chảy máu / Độc / Bỏng có giới hạn mỗi lượt** đúng như mô tả chiêu (ví dụ "tối đa 150k").
+- **Né tránh của boss** tối đa 3000.
+- **Ải Bí Ẩn** chấm tối đa **5 sao**: không mất đồng hành và thắng trong 20 lượt được 5 sao, trong 30 lượt được 4 sao. Càn quét và rương đủ sao yêu cầu 5 sao.
+- **Quà online:** đạt mốc thì dừng đếm giờ. Nhận quà xong mới bắt đầu đếm mốc kế tiếp.
+- **Vật phẩm:** rà soát toàn bộ vật phẩm, 12 món đã dùng đúng công dụng như bản gốc.
+- Chiêu có **hiệu ứng thứ 5** (ví dụ Susanoo, Vĩ Thú Ngọc) nay áp dụng đủ hiệu ứng.
+
+---
+
+## 🐞 Sửa lỗi
+
+- Sửa lỗi bảng **Biến thân** thiếu tab **Hashirama Tiên Nhân** và **Minato**.
+- Sửa lỗi **icon thẻ biến hình Hashirama Tiên Nhân** hiện sai hình.
+- Sửa tên hiển thị các chỉ số Công thể / nhẫn / ảo thuật.
+
+---
+
+Cảm ơn các bạn đã đồng hành cùng **Naruto Đại Chiến Resurrected**! Gặp lỗi hoặc có góp ý, hãy để lại ở mục **Issues**.
+
+# Naruto Đại Chiến Resurrected — Cập nhật ngày 05/12/2026
 # Bản cập nhật 1.0.2
 
 ## ✨ Tính năng mới
@@ -48,9 +155,8 @@ Naruto Đại Chiến hồi sinh với diện mạo mới
 
 Cảm ơn các bạn đã đồng hành cùng **Boruto Đại Chiến**! Gặp lỗi hoặc có góp ý, hãy để lại ở mục **Issues**.
 
+# Naruto Đại Chiến Resurrected — Cập nhật ngày 04/12/2026
 # Bản cập nhật 1.0.1
-
-**Ngày phát hành:** 04/12/2026
 
 > ⚠️ **Bắt buộc cập nhật:** từ bản này, Launcher PC và ứng dụng Android bản **1.0.0 không vào được game nữa**. Vui lòng tải bản **1.0.1** ở mục **Releases** bên dưới. Người chơi bản Web trên trình duyệt không cần tải gì.
 
