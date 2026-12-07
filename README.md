@@ -63,6 +63,22 @@ Naruto Đại Chiến hồi sinh với diện mạo mới
   - **Vĩ Thú Ngọc:** 310% Sát thương Kỹ năng, giảm 10000 Bạo kích của kẻ địch trong 2 hiệp.
   - Mỗi chiêu có thêm hiệu ứng QTE: sát thương +10% / bỏ qua né tránh / hồi 20 Chakra / đối thủ mất 20 Chakra.
 
+### 🦊 Boss sự kiện Vĩ Thú chia 5 bậc
+
+Boss sự kiện Vĩ Thú (Jinchuriki và Vĩ Thú) nay chia **5 bậc theo cấp boss**. Chỉ số cơ bản vẫn tăng theo từng cấp như trước. **Pet Vĩ Thú** và **thiên phú** của boss thay đổi theo bậc:
+
+| Bậc | Cấp boss | Pet Vĩ Thú | Thiên phú |
+|---|---|---|---|
+| 1 | 30–60 | 1 sao, cấp 2 | Cường hóa (A) |
+| 2 | 61–80 | 2 sao, cấp 4 | Cường hóa (A) |
+| 3 | 81–100 | 3 sao, cấp 6 | Cường hóa (S) + Cuồng Nộ (S) |
+| 4 | 101–110 | 4 sao, cấp 8 | Cường hóa (SS) + Cuồng Nộ (SS) |
+| 5 | 111–120 | 5 sao, cấp 10 | Thiên phú SSS+ |
+
+- Phần sức mạnh pet cộng cho boss tăng dần theo bậc. Ở bậc 5, Jinchuriki nhẹ tay hơn trước một chút.
+- Jinchuriki vẫn giữ 2 thiên phú riêng ở mọi bậc.
+- **Vĩ Thú** (giai đoạn 2 ở bản đồ Nhất Vĩ, Cửu Vĩ) nay cũng **mang pet Vĩ Thú** và thiên phú theo bậc, nên mạnh hơn trước.
+
 ### 🌀 Nhẫn giới đại chiến
 - **Nhẫn giới đại chiến đã mở**: 9 làng (Cỏ, Mưa, Âm Thanh, Thác Nước, Cát, Sương Mù, Mây, Đá, Lá) với các căn cứ để chiếm giữ.
 - Đánh quái canh hoặc chủ căn cứ để chiếm. Giữ căn cứ nhận **Bí kỹ + Cuộn mỗi giờ** (căn cứ boss thưởng nhiều hơn).
