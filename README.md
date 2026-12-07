@@ -38,6 +38,26 @@ Naruto Đại Chiến hồi sinh với diện mạo mới
 - Thiên phú đã chọn có hiệu lực ngay trong trận và hiện trong bảng chi tiết đồng hành.
 - Lưu ý: một số thiên phú cần cấm thuật đi kèm (Izanagi / Hồi sinh) mới phát huy tác dụng.
 
+### 💥 Đột phá: giữ lại và mất gì
+
+Áp dụng cho mọi lần đột phá: **B → A, A → S, S → SS, SS → SSS** và **đột phá lại ở SSS**.
+
+| Mục | Sau khi đột phá |
+|---|---|
+| **Huyết kế** | Giữ nguyên, không mất điểm |
+| **Bồi dưỡng** | Mất **20%** số điểm đã nâng (mỗi chỉ số còn 80%) |
+| **Bát Môn** | **Mất hết**, phải kích hoạt và nâng lại từ đầu |
+| Trang bị, đội hình, thú, Ràng buộc | Giữ nguyên |
+
+- Ví dụ: Bồi dưỡng 100 / 57 / 33 / 1 sau đột phá còn 80 / 45 / 26 / 0.
+- Nâng bậc +1, +2… bình thường trong cùng hạng **không** bị ảnh hưởng, vẫn giữ đủ như cũ.
+
+## 🔁 Truyền thừa đồng hành đã đột phá
+
+- Đồng hành đã đột phá đem **truyền thừa** cho đồng hành khác sẽ về **cấp độ +0 ban đầu** và **thiên phú gốc**. Thiên phú tự chọn sau đột phá sẽ mất.
+
+Cảm ơn các bạn đã đồng hành cùng **Naruto Đại Chiến Resurrected**!
+
 ### 🪨 Đồng hành mới: Muu (SS)
 - Thêm đồng hành **Muu (SS)** với hoạt ảnh riêng (bay lướt trên bản đồ) và 4 chiêu theo hệ của Onoki.
 - Chiêu mộ ở Lv85, cần Deidara SS+10 và Konan SS+10. Có thể nâng tới **SS+30**.
