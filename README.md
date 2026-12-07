@@ -63,7 +63,7 @@ Naruto Đại Chiến hồi sinh với diện mạo mới
   - **Vĩ Thú Ngọc:** 310% Sát thương Kỹ năng, giảm 10000 Bạo kích của kẻ địch trong 2 hiệp.
   - Mỗi chiêu có thêm hiệu ứng QTE: sát thương +10% / bỏ qua né tránh / hồi 20 Chakra / đối thủ mất 20 Chakra.
 
-### 🦊 Boss sự kiện Vĩ Thú chia 5 bậc
+## 🦊 Boss sự kiện Vĩ Thú chia 5 bậc
 
 Boss sự kiện Vĩ Thú (Jinchuriki và Vĩ Thú) nay chia **5 bậc theo cấp boss**. Chỉ số cơ bản vẫn tăng theo từng cấp như trước. **Pet Vĩ Thú** và **thiên phú** của boss thay đổi theo bậc:
 
@@ -78,6 +78,47 @@ Boss sự kiện Vĩ Thú (Jinchuriki và Vĩ Thú) nay chia **5 bậc theo cấ
 - Phần sức mạnh pet cộng cho boss tăng dần theo bậc. Ở bậc 5, Jinchuriki nhẹ tay hơn trước một chút.
 - Jinchuriki vẫn giữ 2 thiên phú riêng ở mọi bậc.
 - **Vĩ Thú** (giai đoạn 2 ở bản đồ Nhất Vĩ, Cửu Vĩ) nay cũng **mang pet Vĩ Thú** và thiên phú theo bậc, nên mạnh hơn trước.
+
+## 📊 Bảng chỉ số boss
+
+"Công" là chỉ số công cao nhất của boss (đã gồm pet và thiên phú).
+
+### Bản đồ Nhất Vĩ
+
+| Cấp | Bậc | Jinchuriki — Công | Jinchuriki — HP | Shukaku — Công | Shukaku — HP |
+|---|---|---|---|---|---|
+| 30 | 1 | 5.323 | 1.243.840 | 6.368 | 1.865.760 |
+| 60 | 1 | 44.260 | 8.164.560 | 52.955 | 12.246.840 |
+| 61 | 2 | 52.191 | 8.233.462 | 62.315 | 12.350.193 |
+| 80 | 2 | 92.150 | 21.687.196 | 110.026 | 32.530.794 |
+| 81 | 3 | 96.112 | 21.900.181 | 114.460 | 32.850.271 |
+| 100 | 3 | 272.391 | 150.000.000 | 324.391 | 225.000.000 |
+| 101 | 4 | 279.931 | 165.000.000 | 332.331 | 247.500.000 |
+| 110 | 4 | 373.953 | 600.000.000 | 443.953 | 900.000.000 |
+| 111 | 5 | 388.281 | 612.000.000 | 459.281 | 918.000.000 |
+| 120 | 5 | 437.500 | 990.000.000 | 517.500 | 1.485.000.000 |
+
+### Bản đồ Cửu Vĩ
+
+| Cấp | Bậc | Jinchuriki — Công | Jinchuriki — HP | Kurama — Công | Kurama — HP |
+|---|---|---|---|---|---|
+| 30 | 1 | 5.387 | 1.243.840 | 6.432 | 1.865.760 |
+| 60 | 1 | 44.792 | 8.164.560 | 53.487 | 12.246.840 |
+| 61 | 2 | 52.748 | 8.233.462 | 62.872 | 12.350.193 |
+| 80 | 2 | 93.133 | 21.687.196 | 111.009 | 32.530.794 |
+| 81 | 3 | 96.808 | 21.900.181 | 115.156 | 32.850.271 |
+| 100 | 3 | 274.365 | 150.000.000 | 326.365 | 225.000.000 |
+| 101 | 4 | 282.173 | 165.000.000 | 334.573 | 247.500.000 |
+| 110 | 4 | 376.949 | 600.000.000 | 446.949 | 900.000.000 |
+| 111 | 5 | 394.937 | 612.000.000 | 465.937 | 918.000.000 |
+| 120 | 5 | 445.000 | 990.000.000 | 525.000 | 1.485.000.000 |
+
+### Jinchuriki các bản đồ khác ở cấp 120
+
+| Bản đồ | Công | HP |
+|---|---|---|
+| Nhị Vĩ, Tam Vĩ | 437.500 | ~990.000.000 |
+| Tứ Vĩ → Bát Vĩ | 400.000 | ~990.000.000 |
 
 ### 🌀 Nhẫn giới đại chiến
 - **Nhẫn giới đại chiến đã mở**: 9 làng (Cỏ, Mưa, Âm Thanh, Thác Nước, Cát, Sương Mù, Mây, Đá, Lá) với các căn cứ để chiếm giữ.
