@@ -1,6 +1,6 @@
 # NarutoDaiChien_Resurrected
 Naruto Đại Chiến hồi sinh với diện mạo mới
-
+# Link tải : https://github.com/dophu25502hd-source/Naruto-Dai-Chien_Resurrected/releases
 # Naruto Đại Chiến Resurrected — Cập nhật ngày 07/12/2026
 
 > **Phiên bản 1.0.3** — gồm mọi thay đổi đã lên server từ bản cập nhật 05/12/2026 (gộp cả nội dung cập nhật 06/12/2026).
